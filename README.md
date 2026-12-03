@@ -42,5 +42,5 @@ I want to grow into a software developer who can take a project from the first c
 📫 Reach me
 🌍 Agency: createagency.io
 💼 LinkedIn: Clinton Olatunji
-📧 Email: YOUR_EMAIL
+📧 Email: clintonolatunji10@gmail.com
 <!-- Footer wave --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer wave" /> </p>
